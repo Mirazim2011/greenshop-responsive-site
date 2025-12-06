@@ -1,0 +1,175 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 25px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+.close-button {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.thank-you-image {
+    width: 70px;
+    height: auto;
+    margin: 0 auto 15px;
+    display: block;
+}
+
+.order-details {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    align-items: center;
+}
+
+.order-details p {
+    border-radius: 5px;
+    background-color: #fbfbfb;
+}
+
+.order-summary-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.order-summary-row p {
+    flex: 1;
+    font-size: 14px;
+    margin: 0;
+}
+
+.shipping-total {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.shipping-total p {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.shipping-total .total-amount {
+    font-size: 18px;
+    color: #46A358;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+
+.order-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.order-quantity {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+.track-order-button {
+    background: #46A358;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.track-order-button:hover {
+    background: #3a7d4f;
+}
+
+@media (max-width: 600px) {
+    .modal-content {
+        padding: 20px 15px;
+        width: 95%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .order-details {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap: 5px;
+    }
+
+    .order-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        text-align: left;
+    }
+
+    .order-item>div {
+        flex: 1;
+        width: 100%;
+    }
+
+    .order-quantity,
+    .order-price {
+        align-self: flex-end;
+        width: 100%;
+        text-align: right;
+    }
+
+    .shipping-total {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .track-order-button {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .thank-you-image {
+        width: 50px;
+        margin-bottom: 10px;
+    }
+}
